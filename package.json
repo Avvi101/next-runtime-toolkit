@@ -1,0 +1,96 @@
+{
+  "name": "next-runtime-toolkit",
+  "version": "0.1.0",
+  "description": "A multi-toolkit package for Next.js runtime debugging, action control, and developer instrumentation.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./action-backpressure": {
+      "types": "./dist/action-backpressure.d.ts",
+      "import": "./dist/action-backpressure.js"
+    },
+    "./action-idempotency": {
+      "types": "./dist/action-idempotency.d.ts",
+      "import": "./dist/action-idempotency.js"
+    },
+    "./hydration-guard": {
+      "types": "./dist/hydration-guard.d.ts",
+      "import": "./dist/hydration-guard.js"
+    },
+    "./stream-trace": {
+      "types": "./dist/stream-trace.d.ts",
+      "import": "./dist/stream-trace.js"
+    },
+    "./cache-signals": {
+      "types": "./dist/cache-signals.d.ts",
+      "import": "./dist/cache-signals.js"
+    },
+    "./dev-notes": {
+      "types": "./dist/dev-notes.d.ts",
+      "import": "./dist/dev-notes.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "license": "MIT",
+  "author": "Akshat <theworkersdesk@gmail.com>",
+  "homepage": "https://github.com/Avvi101/next-runtime-toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/Avvi101/next-runtime-toolkit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Avvi101/next-runtime-toolkit.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "check": "npm run test && npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run check"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.5.2",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "jsdom": "^26.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "peerDependencies": {
+    "next": "^14.0.0 || ^15.0.0 || ^16.0.0",
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "server-actions",
+    "hydration",
+    "suspense",
+    "debugging",
+    "developer-experience",
+    "instrumentation"
+  ]
+}
+
